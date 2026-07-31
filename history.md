@@ -1,5 +1,19 @@
 # 修改历史
 
+## 2026-08-01 — 移除 FAQ「AI quota reset」卡片
+
+### 需求
+去掉 FAQ 中「How often does my AI quota reset?」这一条。
+
+### 方案
+从 `FAQ.astro` 的 `faqs` 数组中删除对应 question/answer 条目。
+
+### 修改文件
+- `src/components/FAQ.astro`
+- `history.md`
+
+---
+
 ## 2026-06-27 — 移除首页 Free & Plus 定价区块
 
 ### 需求
